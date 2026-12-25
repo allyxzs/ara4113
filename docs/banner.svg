@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#134e4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#g)"/>
+  <g fill="#ffffff" opacity="0.9">
+    <ellipse cx="980" cy="150" rx="110" ry="55"/>
+    <polygon points="1075,150 1150,95 1150,205"/>
+    <circle cx="925" cy="135" r="10" fill="#134e4a"/>
+    <circle cx="860" cy="80" r="14" opacity="0.6"/>
+    <circle cx="890" cy="45" r="9" opacity="0.5"/>
+    <circle cx="830" cy="115" r="8" opacity="0.5"/>
+  </g>
+  <text x="70" y="135" font-family="sans-serif" font-size="58" font-weight="bold" fill="#ffffff">ARA 4113 · Chronicler · Fish &amp; Aquariums</text>
+  <text x="72" y="195" font-family="sans-serif" font-size="30" fill="#ccfbf1">Crystal core · local-first · EN/PT/ES</text>
+</svg>
